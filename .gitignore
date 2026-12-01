@@ -1,0 +1,14 @@
+# Excluded version
+dark/
+
+# Dependencies & environments
+node_modules/
+.env
+.env.*
+
+# OS & temp files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak

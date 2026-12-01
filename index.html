@@ -1,0 +1,2170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wheat Granite Construction LLC | Interior &amp; Exterior Home Remodeling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body style="margin: 0; padding: 0;">
+
+  <!-- ==========================================================================
+     WHEAT GRANITE CONSTRUCTION LLC — LIGHT PALETTE (MOBILE-FIRST)
+     Designed with Taste Skills & Emil Kowalski Design Engineering Principles
+     Scoped with .wgl-root for 100% WordPress / Elementor isolation.
+     ========================================================================== -->
+
+  <style>
+    /* --------------------------------------------------------------------------
+   1. DESIGN TOKENS (LIGHT PALETTE & SCALING)
+   -------------------------------------------------------------------------- */
+    .wgl-root {
+      --wgl-bg: #fafaf8;
+      /* Alabaster gallery canvas */
+      --wgl-surface: #ffffff;
+      /* Crisp white surfaces */
+      --wgl-surface-alt: #f3efe8;
+      /* Warm limestone travertine */
+      --wgl-surface-dark: #15181d;
+      /* Deep granite charcoal */
+      --wgl-ink: #16191d;
+      /* Primary high-contrast text */
+      --wgl-ink-secondary: #4d5460;
+      /* Refined graphite subtitle/copy */
+      --wgl-ink-muted: #747c8a;
+      /* Subtle metadata text */
+      --wgl-wheat: #b88628;
+      /* Carolina Golden Wheat accent */
+      --wgl-wheat-hover: #9c6e19;
+      /* Deep rich amber on hover */
+      --wgl-wheat-tint: rgba(184, 134, 40, 0.08);
+      /* 8% tint for icon badges */
+      --wgl-wheat-border: rgba(184, 134, 40, 0.28);
+      --wgl-border: rgba(22, 25, 29, 0.08);
+      --wgl-border-light: rgba(255, 255, 255, 0.12);
+      --wgl-radius-sm: 6px;
+      --wgl-radius-md: 10px;
+      --wgl-radius-lg: 16px;
+      --wgl-font-head: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --wgl-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --wgl-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.03);
+      --wgl-shadow-md: 0 4px 16px -2px rgba(0, 0, 0, 0.06), 0 12px 28px -6px rgba(0, 0, 0, 0.07);
+      --wgl-shadow-lg: 0 16px 40px -10px rgba(0, 0, 0, 0.12);
+      --wgl-header-h: 68px;
+
+      box-sizing: border-box;
+      font-family: var(--wgl-font-body);
+      color: var(--wgl-ink);
+      background-color: var(--wgl-bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    .wgl-root *,
+    .wgl-root *::before,
+    .wgl-root *::after {
+      box-sizing: border-box;
+    }
+
+    .wgl-root a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 180ms ease, opacity 180ms ease;
+    }
+
+    .wgl-root img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .wgl-root ul,
+    .wgl-root ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .wgl-root p {
+      margin: 0 0 1rem;
+    }
+
+    /* --------------------------------------------------------------------------
+   2. MOBILE-FIRST BASE LAYOUT (PHONE: 0px - 639px)
+   -------------------------------------------------------------------------- */
+    .wgl-container {
+      width: min(1200px, 100% - 32px);
+      margin-inline: auto;
+    }
+
+    .wgl-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--wgl-font-head);
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      color: var(--wgl-wheat);
+      margin-bottom: 0.75rem;
+    }
+
+    .wgl-eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 14px;
+      height: 2px;
+      background: var(--wgl-wheat);
+    }
+
+    .wgl-root h1,
+    .wgl-root h2,
+    .wgl-root h3,
+    .wgl-root h4 {
+      font-family: var(--wgl-font-head);
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.5em;
+      color: var(--wgl-ink);
+    }
+
+    .wgl-root h1 {
+      font-size: clamp(2.15rem, 6.5vw, 3.85rem);
+      text-wrap: balance;
+    }
+
+    .wgl-root h1 span {
+      color: var(--wgl-wheat);
+      display: block;
+      font-size: 0.75em;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-top: 0.25em;
+    }
+
+    .wgl-root h2 {
+      font-size: clamp(1.75rem, 4.8vw, 2.75rem);
+      text-wrap: balance;
+    }
+
+    .wgl-root h3 {
+      font-size: 1.25rem;
+    }
+
+    /* --------------------------------------------------------------------------
+   3. BUTTONS (TACTILE EMIL KOWALSKI MICRO-INTERACTIONS)
+   -------------------------------------------------------------------------- */
+    .wgl-root .wgl-btn,
+    .wgl-root a.wgl-btn,
+    .wgl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0.85rem 1.6rem;
+      border-radius: var(--wgl-radius-sm);
+      font-family: var(--wgl-font-head);
+      font-weight: 600;
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      text-decoration: none !important;
+      transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+        background 180ms ease, color 180ms ease, border-color 180ms ease;
+      min-height: 48px;
+      /* Touch target minimum */
+    }
+
+    .wgl-root .wgl-btn:hover,
+    .wgl-root a.wgl-btn:hover,
+    .wgl-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--wgl-shadow-md);
+      text-decoration: none !important;
+    }
+
+    .wgl-root .wgl-btn:active,
+    .wgl-root a.wgl-btn:active,
+    .wgl-btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .wgl-root .wgl-btn--primary,
+    .wgl-root a.wgl-btn--primary,
+    .wgl-btn--primary {
+      background: var(--wgl-wheat);
+      color: #ffffff !important;
+      border-color: var(--wgl-wheat);
+    }
+
+    .wgl-root .wgl-btn--primary:hover,
+    .wgl-root a.wgl-btn--primary:hover,
+    .wgl-btn--primary:hover {
+      background: var(--wgl-wheat-hover);
+      border-color: var(--wgl-wheat-hover);
+      color: #ffffff !important;
+    }
+
+    .wgl-root .wgl-btn--dark,
+    .wgl-root a.wgl-btn--dark,
+    .wgl-btn--dark {
+      background: var(--wgl-ink);
+      color: #ffffff !important;
+      border-color: var(--wgl-ink);
+    }
+
+    .wgl-root .wgl-btn--dark:hover,
+    .wgl-root a.wgl-btn--dark:hover,
+    .wgl-btn--dark:hover {
+      background: #252a32;
+      border-color: #252a32;
+      color: #ffffff !important;
+    }
+
+    .wgl-root .wgl-btn--outline,
+    .wgl-root a.wgl-btn--outline,
+    .wgl-btn--outline {
+      background: transparent;
+      border-color: var(--wgl-border);
+      color: var(--wgl-ink) !important;
+    }
+
+    .wgl-root .wgl-btn--outline:hover,
+    .wgl-root a.wgl-btn--outline:hover,
+    .wgl-btn--outline:hover {
+      border-color: var(--wgl-wheat);
+      color: var(--wgl-wheat) !important;
+      background: var(--wgl-wheat-tint);
+    }
+
+    .wgl-root .wgl-btn--sm,
+    .wgl-root a.wgl-btn--sm,
+    .wgl-btn--sm {
+      padding: 0.55rem 1.15rem;
+      font-size: 0.82rem;
+      min-height: 40px;
+    }
+
+    .wgl-root .wgl-btn--block,
+    .wgl-root a.wgl-btn--block,
+    .wgl-btn--block {
+      width: 100%;
+    }
+
+    /* --------------------------------------------------------------------------
+   4. HEADER (LIGHT STICKY GLASS)
+   -------------------------------------------------------------------------- */
+    .wgl-header {
+      position: sticky;
+      top: var(--wgl-sticky-top, 0px);
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--wgl-border);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .wgl-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: var(--wgl-header-h);
+      gap: 1rem;
+    }
+
+    .wgl-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+.wgl-brand__mark {
+  width: 44px;
+  height: 44px;
+  background: #000000;
+  border: 1px solid var(--wgl-wheat-border);
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  padding: 3px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  flex-shrink: 0;
+}
+
+.wgl-brand__mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+    .wgl-brand__text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wgl-brand__name {
+      font-family: var(--wgl-font-head);
+      font-weight: 700;
+      font-size: 1.12rem;
+      font-size: 1.08rem;
+      color: var(--wgl-ink);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .wgl-brand__sub {
+      font-family: var(--wgl-font-head);
+      font-size: 0.64rem;
+      letter-spacing: 0.16em;
+      font-size: 0.62rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--wgl-wheat);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .wgl-nav {
+      display: none;
+      /* Revealed in desktop breakpoint */
+    }
+
+    .wgl-header__actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .wgl-header__actions .wgl-btn {
+      white-space: nowrap !important;
+      flex-shrink: 0;
+      padding: 0.52rem 0.9rem;
+      font-size: 0.78rem;
+      min-height: 40px;
+    }
+
+    .wgl-header__phone {
+      display: flex;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      color: var(--wgl-ink);
+      color: var(--wgl-ink) !important;
+      font-family: var(--wgl-font-head);
+      font-weight: 700;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
+    .wgl-header__phone svg {
+      width: 17px;
+      height: 17px;
+      fill: var(--wgl-wheat);
+    }
+
+    /* --------------------------------------------------------------------------
+   5. HERO SECTION (WARM ARCHITECTURAL LIGHT WITH KEN BURNS)
+   -------------------------------------------------------------------------- */
+    .wgl-hero {
+      position: relative;
+      background: var(--wgl-surface-alt);
+      padding: 3.5rem 0 4rem;
+      overflow: hidden;
+      isolation: isolate;
+      border-bottom: 1px solid var(--wgl-border);
+    }
+
+    .wgl-hero__bg {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      opacity: 1;
+    }
+
+    .wgl-hero__slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation: wglKenBurns 30s linear infinite;
+      animation-delay: calc(var(--slide-idx) * 6s);
+    }
+
+    .wgl-hero__slide:first-child {
+      animation-delay: -1.5s;
+    }
+
+    @keyframes wglKenBurns {
+      0% {
+        opacity: 0;
+        transform: scale(1);
+      }
+
+      4% {
+        opacity: 1;
+      }
+
+      20% {
+        opacity: 1;
+      }
+
+      24% {
+        opacity: 0;
+        transform: scale(1.06) translate(-1%, -0.5%);
+      }
+
+      100% {
+        opacity: 0;
+        transform: scale(1.06) translate(-1%, -0.5%);
+      }
+    }
+
+    .wgl-hero__overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(ellipse 800px 500px at 75% 35%, rgba(184, 134, 40, 0.08), transparent 70%),
+        linear-gradient(180deg, rgba(250, 250, 248, 0.84) 0%, rgba(243, 239, 232, 0.72) 55%, rgba(243, 239, 232, 0.88) 100%);
+    }
+
+    @media (min-width: 1024px) {
+      .wgl-hero__overlay {
+        background: radial-gradient(ellipse 800px 500px at 75% 35%, rgba(184, 134, 40, 0.08), transparent 70%),
+          linear-gradient(95deg, rgba(250, 250, 248, 0.94) 0%, rgba(250, 250, 248, 0.82) 48%, rgba(243, 239, 232, 0.22) 100%);
+      }
+    }
+
+    .wgl-hero__copy {
+      max-width: 46rem;
+    }
+
+    .wgl-hero__lead {
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: var(--wgl-ink-secondary);
+      margin-bottom: 1.6rem;
+    }
+
+    .wgl-hero__points {
+      display: grid;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .wgl-point {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--wgl-ink);
+    }
+
+    .wgl-point svg {
+      width: 18px;
+      height: 18px;
+      fill: var(--wgl-wheat);
+      flex-shrink: 0;
+    }
+
+    .wgl-hero__actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    /* --------------------------------------------------------------------------
+   6. TRUST STATS BAR (Vibrant Golden Wheat Accent)
+   -------------------------------------------------------------------------- */
+    .wgl-trust {
+      background: linear-gradient(135deg, #b88628 0%, #d49b2e 45%, #a67215 100%);
+      border-top: 1px solid rgba(255, 255, 255, 0.35);
+      border-bottom: 2px solid #7d540d;
+      box-shadow: 0 10px 28px -4px rgba(184, 134, 40, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      position: relative;
+      z-index: 2;
+    }
+
+    .wgl-trust__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .wgl-trust__item {
+      padding: 1.4rem 1rem;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.25);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: background 200ms ease;
+    }
+
+    .wgl-trust__item:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .wgl-trust__item:first-child {
+      border-top: 0;
+    }
+
+    .wgl-trust__num {
+      font-family: var(--wgl-font-head);
+      font-size: 2.35rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+      letter-spacing: -0.01em;
+    }
+
+    .wgl-trust__label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: rgba(255, 255, 255, 0.95);
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
+    }
+
+    /* --------------------------------------------------------------------------
+   7. SECTIONS & GENERAL CARDS
+   -------------------------------------------------------------------------- */
+    .wgl-section {
+      padding: 4rem 0;
+    }
+
+    .wgl-section--alt {
+      background-color: var(--wgl-surface-alt);
+    }
+
+    .wgl-section--white {
+      background-color: var(--wgl-surface);
+    }
+
+    .wgl-section__head {
+      max-width: 44rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .wgl-section__head--center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .wgl-section__sub {
+      font-size: 1.05rem;
+      color: var(--wgl-ink-secondary);
+    }
+
+    /* Split layout on mobile: single column */
+    .wgl-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .wgl-split__media {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .wgl-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--wgl-radius-md);
+      overflow: hidden;
+      background: #e7e2d8;
+      border: 1px solid var(--wgl-border);
+      box-shadow: var(--wgl-shadow-md);
+    }
+
+    .wgl-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .wgl-media:hover img {
+      transform: scale(1.025);
+    }
+
+    .wgl-media__badge {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      color: var(--wgl-wheat);
+      padding: 5px 12px;
+      border-radius: 4px;
+      font-family: var(--wgl-font-head);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--wgl-border);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    /* --------------------------------------------------------------------------
+   8. 6 CORE SERVICES GRID (LIGHT ELEVATED CARDS)
+   -------------------------------------------------------------------------- */
+    .wgl-services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .wgl-card-service {
+      background: var(--wgl-surface);
+      border: 1px solid var(--wgl-border);
+      border-radius: var(--wgl-radius-md);
+      padding: 1.8rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--wgl-shadow-sm);
+      transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 200ms ease;
+    }
+
+    .wgl-card-service::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--wgl-wheat);
+      opacity: 0.3;
+      transition: opacity 200ms ease;
+    }
+
+    .wgl-card-service:hover {
+      transform: translateY(-2px);
+      border-color: var(--wgl-wheat);
+      box-shadow: var(--wgl-shadow-md);
+    }
+
+    .wgl-card-service:hover::before {
+      opacity: 1;
+    }
+
+    .wgl-card-service__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.2rem;
+    }
+
+    .wgl-card-service__num {
+      font-family: var(--wgl-font-head);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--wgl-wheat);
+      letter-spacing: 0.12em;
+    }
+
+    .wgl-card-service__icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: var(--wgl-wheat-tint);
+      border: 1px solid var(--wgl-wheat-border);
+      display: grid;
+      place-items: center;
+      color: var(--wgl-wheat);
+    }
+
+    .wgl-card-service__icon svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .wgl-card-service h3 {
+      font-size: 1.28rem;
+      margin-bottom: 0.5rem;
+      color: var(--wgl-ink);
+    }
+
+    .wgl-card-service p {
+      color: var(--wgl-ink-secondary);
+      font-size: 0.94rem;
+      line-height: 1.6;
+      margin-bottom: 1.2rem;
+      flex-grow: 1;
+    }
+
+    .wgl-card-service__link {
+      font-family: var(--wgl-font-head);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--wgl-wheat);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .wgl-card-service__link svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      transition: transform 180ms ease;
+    }
+
+    .wgl-card-service:hover .wgl-card-service__link svg {
+      transform: translateX(4px);
+    }
+
+    /* --------------------------------------------------------------------------
+   9. GALLERY / AUTHENTIC PROJECTS GRID
+   -------------------------------------------------------------------------- */
+    .wgl-gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .wgl-gallery-card {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--wgl-radius-md);
+      overflow: hidden;
+      background: #e4dfd5;
+      box-shadow: var(--wgl-shadow-sm);
+      border: 1px solid var(--wgl-border);
+    }
+
+    .wgl-gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .wgl-gallery-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .wgl-gallery-card__caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 1.2rem 1rem 0.8rem;
+      background: linear-gradient(0deg, rgba(21, 24, 29, 0.9) 0%, rgba(21, 24, 29, 0.3) 65%, transparent 100%);
+      color: #ffffff;
+    }
+
+    .wgl-gallery-card__tag {
+      font-family: var(--wgl-font-head);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #dfb268;
+      font-weight: 700;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .wgl-gallery-card__title {
+      font-family: var(--wgl-font-head);
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    /* --------------------------------------------------------------------------
+   10. OUR 4-STEP PROCESS
+   -------------------------------------------------------------------------- */
+    .wgl-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .wgl-step-card {
+      background: var(--wgl-surface);
+      border: 1px solid var(--wgl-border);
+      border-top: 3px solid var(--wgl-wheat);
+      border-radius: var(--wgl-radius-md);
+      padding: 1.8rem 1.5rem;
+      box-shadow: var(--wgl-shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wgl-step-card__num {
+      font-family: var(--wgl-font-head);
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--wgl-wheat);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    .wgl-step-card h3 {
+      font-size: 1.22rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .wgl-step-card p {
+      color: var(--wgl-ink-secondary);
+      font-size: 0.92rem;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* --------------------------------------------------------------------------
+   11. ABOUT MOSAIC
+   -------------------------------------------------------------------------- */
+    .wgl-mosaic {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .wgl-mosaic__item {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--wgl-radius-md);
+      overflow: hidden;
+      background: #ded9cd;
+      border: 1px solid var(--wgl-border);
+      box-shadow: var(--wgl-shadow-sm);
+    }
+
+    .wgl-mosaic__item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 400ms ease;
+    }
+
+    .wgl-mosaic__item:hover img {
+      transform: scale(1.025);
+    }
+
+    .wgl-mosaic__badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(6px);
+      color: var(--wgl-ink);
+      font-family: var(--wgl-font-head);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--wgl-border);
+    }
+
+    /* --------------------------------------------------------------------------
+   12. FAQ ACCORDION
+   -------------------------------------------------------------------------- */
+    .wgl-faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .wgl-faq-item {
+      background: var(--wgl-surface);
+      border: 1px solid var(--wgl-border);
+      border-radius: var(--wgl-radius-md);
+      overflow: hidden;
+      box-shadow: var(--wgl-shadow-sm);
+      transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .wgl-faq-item[open] {
+      border-color: var(--wgl-wheat);
+      box-shadow: var(--wgl-shadow-md);
+    }
+
+    .wgl-faq-summary {
+      cursor: pointer;
+      list-style: none;
+      font-family: var(--wgl-font-head);
+      font-weight: 700;
+      font-size: 1.04rem;
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      color: var(--wgl-ink);
+    }
+
+    .wgl-faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .wgl-faq-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--wgl-wheat-tint);
+      color: var(--wgl-wheat);
+      display: grid;
+      place-items: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+      transition: transform 200ms ease, background 200ms ease;
+    }
+
+    .wgl-faq-item[open] .wgl-faq-icon {
+      transform: rotate(45deg);
+      background: var(--wgl-wheat);
+      color: #ffffff;
+    }
+
+    .wgl-faq-body {
+      padding: 0 1.25rem 1.25rem;
+      color: var(--wgl-ink-secondary);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    /* --------------------------------------------------------------------------
+   13. FINAL CTA & CRM FORM SECTION
+   -------------------------------------------------------------------------- */
+    .wgl-cta {
+      background: var(--wgl-surface-alt);
+      border-top: 1px solid var(--wgl-border);
+      padding: 4rem 0 5rem;
+    }
+
+    .wgl-form-card {
+      background: var(--wgl-surface);
+      border: 1px solid var(--wgl-border);
+      border-top: 4px solid var(--wgl-wheat);
+      border-radius: var(--wgl-radius-lg);
+      padding: 1.8rem 1.4rem;
+      box-shadow: var(--wgl-shadow-lg);
+      position: relative;
+    }
+
+    .wgl-form-header h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .wgl-form-header p {
+      color: var(--wgl-ink-secondary);
+      font-size: 0.92rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .wgl-form-header a {
+      color: var(--wgl-wheat);
+      font-weight: 700;
+    }
+
+    .wgl-crm-slot {
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .wgl-form-fallback {
+      text-align: center;
+      padding: 2rem 1.2rem;
+      border: 1px dashed var(--wgl-wheat-border);
+      border-radius: var(--wgl-radius-md);
+      background: var(--wgl-wheat-tint);
+      color: var(--wgl-ink-secondary);
+      font-size: 0.94rem;
+    }
+
+    .wgl-form-fallback p {
+      margin-bottom: 1.2rem;
+    }
+
+    .wgl-form-fallback .wgl-btn {
+      margin: 6px;
+    }
+
+    /* --------------------------------------------------------------------------
+   14. FOOTER (DARK CONTRAST ANCHOR)
+   -------------------------------------------------------------------------- */
+    .wgl-footer {
+      background: var(--wgl-surface-dark);
+      color: rgba(255, 255, 255, 0.78);
+      padding: 4rem 0 2rem;
+      border-top: 2px solid var(--wgl-wheat);
+    }
+
+    .wgl-footer .wgl-brand__name {
+      color: #ffffff;
+    }
+
+    .wgl-footer p {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.92rem;
+    }
+
+    .wgl-footer__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.2rem;
+      margin-bottom: 3rem;
+    }
+
+    .wgl-footer__col h4 {
+      font-family: var(--wgl-font-head);
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--wgl-wheat);
+      margin-bottom: 1rem;
+    }
+
+    .wgl-footer__col ul {
+      display: grid;
+      gap: 0.65rem;
+      font-size: 0.9rem;
+    }
+
+    .wgl-footer__col a:hover {
+      color: #dfb268;
+    }
+
+    .wgl-footer__contact {
+      display: grid;
+      gap: 0.75rem;
+      font-size: 0.92rem;
+    }
+
+    .wgl-footer__contact a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .wgl-footer__contact svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--wgl-wheat);
+    }
+
+    .wgl-footer__bottom {
+      padding-top: 1.6rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.55);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    /* --------------------------------------------------------------------------
+   15. FLOATING MOBILE CALL BAR (<640px)
+   -------------------------------------------------------------------------- */
+    .wgl-mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      padding: 10px 14px;
+      border-top: 2px solid var(--wgl-wheat);
+      box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .wgl-mobile-bar__inner {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 8px;
+    }
+
+    /* --------------------------------------------------------------------------
+   16. RESPONSIVE BREAKPOINT: TABLET (min-width: 640px)
+   -------------------------------------------------------------------------- */
+    @media (min-width: 640px) {
+      .wgl-container {
+        width: min(1200px, 100% - 40px);
+      }
+
+      .wgl-hero__actions {
+        flex-direction: row;
+      }
+
+      .wgl-trust__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .wgl-trust__item {
+        border-top: 0;
+        border-left: 1px solid rgba(255, 255, 255, 0.25);
+      }
+
+      .wgl-trust__item:nth-child(2n+1) {
+        border-left: 0;
+      }
+
+      .wgl-trust__item:nth-child(n+3) {
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+      }
+
+      .wgl-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+      .wgl-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .wgl-steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .wgl-mosaic {
+        grid-template-columns: 1.1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        aspect-ratio: 4 / 3;
+      }
+
+      .wgl-mosaic__item {
+        aspect-ratio: auto;
+        height: 100%;
+      }
+
+      .wgl-mosaic__item--main {
+        grid-row: 1 / 3;
+      }
+
+      .wgl-footer__grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+      }
+
+      .wgl-footer__bottom {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    /* --------------------------------------------------------------------------
+   17. RESPONSIVE BREAKPOINT: DESKTOP (min-width: 1024px)
+   -------------------------------------------------------------------------- */
+    @media (min-width: 1024px) {
+      .wgl-container {
+        width: min(1200px, 100% - 48px);
+      }
+
+      .wgl-nav {
+        display: flex;
+        align-items: center;
+        gap: 1.8rem;
+      }
+
+      .wgl-header__phone {
+        display: flex;
+      }
+
+      .wgl-nav a {
+        color: var(--wgl-ink);
+        font-size: 0.92rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        position: relative;
+        padding: 4px 0;
+      }
+
+      .wgl-nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 2px;
+        background: var(--wgl-wheat);
+        transition: width 200ms ease;
+      }
+
+      .wgl-nav a:hover {
+        color: var(--wgl-wheat);
+      }
+
+      .wgl-nav a:hover::after {
+        width: 100%;
+      }
+
+      .wgl-hero {
+        min-height: min(84vh, 760px);
+        display: flex;
+        align-items: center;
+        padding: 4.5rem 0 5.5rem;
+      }
+
+      .wgl-trust__grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .wgl-trust__item {
+        border-top: 0 !important;
+        border-left: 1px solid rgba(255, 255, 255, 0.25);
+      }
+
+      .wgl-trust__item:first-child {
+        border-left: 0;
+      }
+
+      .wgl-split {
+        grid-template-columns: 1fr 1fr;
+        gap: 4.5rem;
+        align-items: stretch;
+      }
+
+      .wgl-split--reverse .wgl-split__media,
+      .wgl-split--reverse .wgl-mosaic {
+        order: -1;
+      }
+
+      .wgl-split__media {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+      }
+
+      .wgl-split__media .wgl-media {
+        height: 100%;
+        min-height: 100%;
+        width: 100%;
+        aspect-ratio: auto;
+        flex: 1;
+        display: flex;
+      }
+
+      .wgl-split__media .wgl-media img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+      }
+
+      .wgl-mosaic {
+        height: 100%;
+        min-height: 100%;
+        aspect-ratio: auto;
+      }
+
+      .wgl-services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .wgl-gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .wgl-steps {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .wgl-cta__grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+        gap: 4.5rem;
+        align-items: center;
+      }
+
+      .wgl-mobile-bar {
+        display: none;
+        /* Hide floating bar on desktop */
+      }
+
+      .wgl-footer {
+        padding-bottom: 3rem;
+      }
+    }
+  </style>
+
+  <div class="wgl-root">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="wgl-header" id="top">
+    <div class="wgl-container wgl-header__inner">
+      <a href="#top" class="wgl-brand" aria-label="Wheat Granite Construction LLC">
+        <div class="wgl-brand__mark">
+          <img data-src="logo-wheat-granite.jpg" alt="Wheat Granite Construction LLC Logo">
+        </div>
+        <div class="wgl-brand__text">
+          <span class="wgl-brand__name">Wheat Granite</span>
+          <span class="wgl-brand__sub">Construction LLC</span>
+        </div>
+      </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="wgl-nav" aria-label="Main Navigation">
+          <a href="#services">Services</a>
+          <a href="#projects">Our Work</a>
+          <a href="#process">Process</a>
+          <a href="#about">About</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="wgl-header__actions">
+          <a href="tel:+12525292862" class="wgl-header__phone">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+            </svg>
+            <span style="display: none; @media(min-width:640px){display:inline;}">(252) 529-2862</span>
+            <span>(252) 529-2862</span>
+          </a>
+          <a href="#quote" class="wgl-btn wgl-btn--primary wgl-btn--sm">Request a Call</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ==================== HERO SECTION ==================== -->
+      <section class="wgl-hero">
+        <div class="wgl-hero__bg" aria-hidden="true">
+          <div class="wgl-hero__slide" data-bg="wheathgranite20" style="--slide-idx: 0;"></div>
+          <div class="wgl-hero__slide" data-bg="wheathgranite27" style="--slide-idx: 1;"></div>
+          <div class="wgl-hero__slide" data-bg="wheathgranite23" style="--slide-idx: 2;"></div>
+          <div class="wgl-hero__slide" data-bg="wheathgranite37" style="--slide-idx: 3;"></div>
+          <div class="wgl-hero__slide" data-bg="wheathgranite16" style="--slide-idx: 4;"></div>
+        </div>
+        <div class="wgl-hero__overlay"></div>
+
+        <div class="wgl-container">
+          <div class="wgl-hero__copy">
+            <div class="wgl-eyebrow">Aulander, NC · Ahoskie, NC &amp; Surrounding Communities</div>
+
+            <!-- MANDATORY: Single H1 starting with target keyword -->
+            <h1>Interior &amp; Exterior Home Remodeling <span>Built on Honesty, Precision &amp; 7 Years of
+                Experience</span></h1>
+
+            <p class="wgl-hero__lead">
+              Dependable residential construction from North Carolina's trusted remodeling team. Led directly by owner
+              Fidencio Reyes Mejía, we bring honest craftsmanship, direct personal communication, and firm upfront
+              quotes to every home.
+            </p>
+
+            <div class="wgl-hero__points">
+              <div class="wgl-point">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>7 Years of Proven Field Experience</span>
+              </div>
+              <div class="wgl-point">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>1-Year Workmanship Warranty on Labor</span>
+              </div>
+              <div class="wgl-point">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>Direct Oversight by Owner Fidencio</span>
+              </div>
+              <div class="wgl-point">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>Firm, Transparent Quotes — Zero Hidden Fees</span>
+              </div>
+            </div>
+
+            <div class="wgl-hero__actions">
+              <a href="#quote" class="wgl-btn wgl-btn--primary">Request a Call</a>
+              <a href="tel:+12525292862" class="wgl-btn wgl-btn--outline">
+                <svg style="width: 17px; height: 17px; fill: currentColor;" viewBox="0 0 24 24">
+                  <path
+                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                </svg>
+                Call (252) 529-2862
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TRUST STATS BAR ==================== -->
+      <section class="wgl-trust">
+        <div class="wgl-container wgl-trust__grid">
+          <div class="wgl-trust__item">
+            <span class="wgl-trust__num">7+</span>
+            <span class="wgl-trust__label">Years of Experience</span>
+          </div>
+          <div class="wgl-trust__item">
+            <span class="wgl-trust__num">6</span>
+            <span class="wgl-trust__label">Core Specialties</span>
+          </div>
+          <div class="wgl-trust__item">
+            <span class="wgl-trust__num">1-Year</span>
+            <span class="wgl-trust__label">Workmanship Warranty</span>
+          </div>
+          <div class="wgl-trust__item">
+            <span class="wgl-trust__num">100%</span>
+            <span class="wgl-trust__label">Direct Owner Contact</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROBLEM / DIFFERENCE SECTION ==================== -->
+      <section class="wgl-section wgl-section--white">
+        <div class="wgl-container wgl-split">
+          <div class="wgl-split__copy">
+            <div class="wgl-eyebrow">The Homeowner Dilemma</div>
+            <h2>Frustrated by Unreliable Contractors &amp; Price Surprises?</h2>
+            <p style="color: var(--wgl-ink-secondary); font-size: 1.05rem;">
+              Many homeowners put off important remodeling projects due to past bad experiences: unreturned calls,
+              missed timelines, subcontractors who cut corners, and surprise bills that inflate the final cost.
+            </p>
+            <p style="color: var(--wgl-ink-secondary); font-size: 1.05rem;">
+              At <strong>Wheat Granite Construction LLC</strong>, we do business on trust. We believe that transparent
+              pricing and daily accountability are just as critical as structural integrity. Owner Fidencio Reyes Mejía
+              personally manages your project from the first handshake to the final nail.
+            </p>
+            <div style="display: grid; gap: 0.85rem; margin: 1.5rem 0 2rem;">
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                </svg>
+                <span><strong>Itemized, Firm Proposals:</strong> You know exactly what you are paying before work
+                  starts.</span>
+              </div>
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                </svg>
+                <span><strong>Owner On Site:</strong> Meticulous craftsmanship, zero excuses, and continuous
+                  updates.</span>
+              </div>
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                </svg>
+                <span><strong>Timeline Integrity:</strong> We respect agreed dates so your life returns to normal
+                  quickly.</span>
+              </div>
+            </div>
+            <a href="#quote" class="wgl-btn wgl-btn--primary">
+              Schedule an On-Site Estimate
+              <svg style="width: 16px; height: 16px; fill: currentColor; margin-left: 4px;" viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="wgl-split__media">
+            <figure class="wgl-media">
+              <img data-src="wheathgranite19" alt="Wheat Granite Construction quality work" loading="lazy">
+              <div class="wgl-media__badge">Guaranteed Workmanship</div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 6 CORE SERVICES ==================== -->
+      <section class="wgl-section wgl-section--alt" id="services">
+        <div class="wgl-container">
+          <div class="wgl-section__head">
+            <div class="wgl-eyebrow">Our Specialized Trades</div>
+            <h2>Full-Scope Residential Construction &amp; Remodeling</h2>
+            <p class="wgl-section__sub">
+              Six core residential disciplines delivered with consistent quality by one trusted local team.
+            </p>
+          </div>
+
+          <div class="wgl-services-grid">
+            <!-- 01 Remodeling -->
+            <article class="wgl-card-service">
+              <div class="wgl-card-service__top">
+                <span class="wgl-card-service__num">01</span>
+                <div class="wgl-card-service__icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 2h1.5v3H12V5zm-2 0h1.5v3H10V5zm-2 0h1.5v3H8V5zm-3 0h1.5v3H5V5zm14 14H5v-9h14v9z" />
+                  </svg>
+                </div>
+              </div>
+              <h3>Interior &amp; Exterior Remodeling</h3>
+              <p>
+                Complete home renovations, kitchen updates, bathroom transformations, wall reconfigurations, and
+                exterior siding upgrades built for long-term comfort and property value.
+              </p>
+              <a href="#quote" class="wgl-card-service__link">
+                <span>Request Quote</span>
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <!-- 02 Decks -->
+            <article class="wgl-card-service">
+              <div class="wgl-card-service__top">
+                <span class="wgl-card-service__num">02</span>
+                <div class="wgl-card-service__icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M21 16.5c0 .83-.67 1.5-1.5 1.5h-15c-.83 0-1.5-.67-1.5-1.5v-9c0-.83.67-1.5 1.5-1.5h15c.83 0 1.5.67 1.5 1.5v9zM5 8v3h14V8H5zm0 5v3h14v-3H5z" />
+                  </svg>
+                </div>
+              </div>
+              <h3>Custom Decks &amp; Porches</h3>
+              <p>
+                Custom outdoor living decks, screened porches, structural framing, railings, steps, and durable deck
+                restorations using pressure-treated lumber or composites.
+              </p>
+              <a href="#quote" class="wgl-card-service__link">
+                <span>Request Quote</span>
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <!-- 03 Concrete -->
+            <article class="wgl-card-service">
+              <div class="wgl-card-service__top">
+                <span class="wgl-card-service__num">03</span>
+                <div class="wgl-card-service__icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M19 4H5c-1.11 0-2 .9-2 2v12c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H5V8h14v10z" />
+                  </svg>
+                </div>
+              </div>
+              <h3>Concrete Work &amp; Slabs</h3>
+              <p>
+                Poured concrete slabs, walkways, driveways, stamped patios, and reinforced equipment pads engineered for
+                strength, stability, and proper drainage.
+              </p>
+              <a href="#quote" class="wgl-card-service__link">
+                <span>Request Quote</span>
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <!-- 04 Landscaping -->
+            <article class="wgl-card-service">
+              <div class="wgl-card-service__top">
+                <span class="wgl-card-service__num">04</span>
+                <div class="wgl-card-service__icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                  </svg>
+                </div>
+              </div>
+              <h3>Landscaping &amp; Grounds</h3>
+              <p>
+                Property grading, lawn sodding, flower bed borders, outdoor beautification, and clean residential
+                landscape improvements that boost curb appeal.
+              </p>
+              <a href="#quote" class="wgl-card-service__link">
+                <span>Request Quote</span>
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <!-- 05 Roofing -->
+            <article class="wgl-card-service">
+              <div class="wgl-card-service__top">
+                <span class="wgl-card-service__num">05</span>
+                <div class="wgl-card-service__icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M19 9.3V4h-3v2.6L12 3 2 12h3v8h5v-6h4v6h5v-8h3l-3-2.7z" />
+                  </svg>
+                </div>
+              </div>
+              <h3>Residential Roofing</h3>
+              <p>
+                Asphalt shingle replacements, leak repairs, ridge vent installations, and complete re-roofing designed
+                to protect your home from coastal Carolina weather.
+              </p>
+              <a href="#quote" class="wgl-card-service__link">
+                <span>Request Quote</span>
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <!-- 06 Tile Installation -->
+            <article class="wgl-card-service">
+              <div class="wgl-card-service__top">
+                <span class="wgl-card-service__num">06</span>
+                <div class="wgl-card-service__icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zm-9 9h7v7H4v-7zm9 0h7v7h-7v-7z" />
+                  </svg>
+                </div>
+              </div>
+              <h3>Tile Installation</h3>
+              <p>
+                Precision tile setting for walk-in showers, bathroom surrounds, kitchen backsplashes, and high-traffic
+                floors with clean grout lines and waterproof backing.
+              </p>
+              <a href="#quote" class="wgl-card-service__link">
+                <span>Request Quote</span>
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== GALLERY / REAL WORK ==================== -->
+      <section class="wgl-section wgl-section--white" id="projects">
+        <div class="wgl-container">
+          <div class="wgl-section__head wgl-section__head--center">
+            <div class="wgl-eyebrow">Real Job Sites · Real Craftsmanship</div>
+            <h2>Recent Projects Across North Carolina</h2>
+            <p class="wgl-section__sub">
+              Authentic photos from our actual residential jobs in Aulander, Ahoskie, and surrounding NC areas.
+            </p>
+          </div>
+
+          <div class="wgl-gallery-grid">
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite2" alt="Custom residential deck construction" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Decks &amp; Porches</span>
+                <span class="wgl-gallery-card__title">Custom Exterior Deck &amp; Railings</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite7" alt="Interior remodeling framing" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Interior Remodeling</span>
+                <span class="wgl-gallery-card__title">Room Renovation &amp; Framing</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite9" alt="Tile shower installation" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Tile Installation</span>
+                <span class="wgl-gallery-card__title">Custom Bathroom Shower &amp; Tile</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite17" alt="Concrete walkway and patio slab" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Concrete Services</span>
+                <span class="wgl-gallery-card__title">Reinforced Slabs &amp; Walkways</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite25" alt="Residential roof shingle replacement" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Roofing</span>
+                <span class="wgl-gallery-card__title">Architectural Shingle Roofing</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite26" alt="Exterior siding and home remodel" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Exterior Remodeling</span>
+                <span class="wgl-gallery-card__title">Exterior Overhaul &amp; Siding</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite33" alt="Grading and landscaping site work" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Landscaping</span>
+                <span class="wgl-gallery-card__title">Property Grading &amp; Lawn Work</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite35" alt="Floor tile installation" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Tile Installation</span>
+                <span class="wgl-gallery-card__title">Floor Tile Setting &amp; Leveling</span>
+              </div>
+            </div>
+
+            <div class="wgl-gallery-card">
+              <img data-src="wheathgranite62" alt="Multi-level deck construction" loading="lazy">
+              <div class="wgl-gallery-card__caption">
+                <span class="wgl-gallery-card__tag">Decks</span>
+                <span class="wgl-gallery-card__title">Elevated Deck Framing &amp; Stairs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== OUR 4-STEP PROCESS ==================== -->
+      <section class="wgl-section wgl-section--alt" id="process">
+        <div class="wgl-container">
+          <div class="wgl-section__head wgl-section__head--center">
+            <div class="wgl-eyebrow">Clear &amp; Predictable</div>
+            <h2>Four Straightforward Steps. Zero Surprises.</h2>
+            <p class="wgl-section__sub">
+              From your first phone call to final walkthrough, we keep every phase organized, respectful, and
+              transparent.
+            </p>
+          </div>
+
+          <div class="wgl-steps">
+            <div class="wgl-step-card">
+              <span class="wgl-step-card__num">01</span>
+              <h3>On-Site Consultation</h3>
+              <p>Fidencio visits your property, evaluates site conditions, listens to your ideas, and reviews your
+                project scope.</p>
+            </div>
+            <div class="wgl-step-card">
+              <span class="wgl-step-card__num">02</span>
+              <h3>Firm, Itemized Quote</h3>
+              <p>You receive a written estimate detailing exact scope, material recommendations, and timeline with no
+                hidden costs.</p>
+            </div>
+            <div class="wgl-step-card">
+              <span class="wgl-step-card__num">03</span>
+              <h3>Clean Job Execution</h3>
+              <p>Our dedicated crew works efficiently, communicates daily progress, and keeps your property clean and
+                organized.</p>
+            </div>
+            <div class="wgl-step-card">
+              <span class="wgl-step-card__num">04</span>
+              <h3>Walkthrough &amp; Warranty</h3>
+              <p>We review every finished detail together to ensure total satisfaction, backed by our 1-Year Workmanship
+                Warranty.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT SECTION ==================== -->
+      <section class="wgl-section wgl-section--white" id="about">
+        <div class="wgl-container wgl-split wgl-split--reverse">
+          <div class="wgl-mosaic">
+            <figure class="wgl-mosaic__item wgl-mosaic__item--main">
+              <img data-src="wheathgranite27" alt="Owner supervision on site" loading="lazy">
+              <div class="wgl-mosaic__badge">Direct Owner Supervision</div>
+            </figure>
+            <figure class="wgl-mosaic__item">
+              <img data-src="wheathgranite16" alt="Structural carpentry detail" loading="lazy">
+              <div class="wgl-mosaic__badge">Structural Carpentry</div>
+            </figure>
+            <figure class="wgl-mosaic__item">
+              <img data-src="wheathgranite23" alt="Remodeling finish work" loading="lazy">
+              <div class="wgl-mosaic__badge">Clean Finishes</div>
+            </figure>
+          </div>
+
+          <div class="wgl-split__copy">
+            <div class="wgl-eyebrow">About Wheat Granite Construction</div>
+            <h2>7 Years of Building Trust, Quality &amp; Direct Owner Accountability</h2>
+            <p style="color: var(--wgl-ink-secondary); font-size: 1.05rem;">
+              Based in Aulander and Ahoskie, North Carolina, <strong>Wheat Granite Construction LLC</strong> was founded
+              on straightforward values: doing what you say you are going to do, on time, with pride and honesty.
+            </p>
+            <p style="color: var(--wgl-ink-secondary); font-size: 1.05rem;">
+              Founder and owner <strong>Fidencio Reyes Mejía</strong> brings over seven years of practical construction
+              experience. We don't pass your project to rotating subcontractors or account managers. When you hire Wheat
+              Granite, you deal directly with the person responsible for the final result.
+            </p>
+            <div style="display: grid; gap: 0.85rem; margin: 1.5rem 0 2rem;">
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span><strong>Direct Accountability:</strong> Single point of contact with owner Fidencio
+                  throughout.</span>
+              </div>
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span><strong>1-Year Workmanship Warranty:</strong> Complete confidence in every deck, remodel, and
+                  slab.</span>
+              </div>
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span><strong>Respectful Crew:</strong> We treat your home as our own, maintaining a clean site
+                  daily.</span>
+              </div>
+            </div>
+            <a href="#quote" class="wgl-btn wgl-btn--primary">Speak Directly with Fidencio</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FAQ ACCORDION ==================== -->
+      <section class="wgl-section wgl-section--alt" id="faq">
+        <div class="wgl-container wgl-split">
+          <div>
+            <div class="wgl-eyebrow">Common Inquiries</div>
+            <h2>Answers Before You Begin</h2>
+            <p class="wgl-section__sub">
+              Straightforward answers to the questions homeowners in Aulander and Ahoskie ask us most frequently.
+            </p>
+            <div style="margin-top: 2rem;">
+              <p style="font-weight: 700; color: var(--wgl-ink); margin-bottom: 0.5rem;">Have a specific project
+                question?</p>
+              <a href="tel:+12525292862" class="wgl-btn wgl-btn--primary wgl-btn--sm">
+                <svg style="width: 15px; height: 15px; fill: currentColor; margin-right: 4px;" viewBox="0 0 24 24">
+                  <path
+                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                </svg>
+                Call (252) 529-2862
+              </a>
+            </div>
+          </div>
+
+          <div class="wgl-faq-list">
+            <!-- FAQ 1 (From Brief) -->
+            <details class="wgl-faq-item" open>
+              <summary class="wgl-faq-summary">
+                <span>How much will my remodeling project cost?</span>
+                <span class="wgl-faq-icon">+</span>
+              </summary>
+              <div class="wgl-faq-body">
+                Pricing depends on square footage, site conditions, scope of work, and chosen materials. We offer free
+                on-site consultations to assess your exact needs, followed by a firm, itemized proposal. You will know
+                the full cost upfront—no surprise charges or hidden extras midway through the job.
+              </div>
+            </details>
+
+            <!-- FAQ 2 (From Brief) -->
+            <details class="wgl-faq-item">
+              <summary class="wgl-faq-summary">
+                <span>Do you offer discounts or bundled rates for multiple services?</span>
+                <span class="wgl-faq-icon">+</span>
+              </summary>
+              <div class="wgl-faq-body">
+                Yes! Because we handle remodeling, custom decks, concrete, landscaping, roofing, and tile installation
+                under one roof, bundling multiple services into a single project (such as a deck + concrete patio, or
+                kitchen remodeling + tile flooring) saves on mobilization and allows us to provide optimized package
+                pricing.
+              </div>
+            </details>
+
+            <!-- FAQ 3 (From Brief) -->
+            <details class="wgl-faq-item">
+              <summary class="wgl-faq-summary">
+                <span>How long does the construction process typically take?</span>
+                <span class="wgl-faq-icon">+</span>
+              </summary>
+              <div class="wgl-faq-body">
+                During our quote stage, we define a realistic timeline based on project scope and material availability.
+                We respect your schedule, arrive on time, and communicate daily updates so you always know the exact
+                progress of your home.
+              </div>
+            </details>
+
+            <!-- FAQ 4 (Location) -->
+            <details class="wgl-faq-item">
+              <summary class="wgl-faq-summary">
+                <span>What service areas do you cover in North Carolina?</span>
+                <span class="wgl-faq-icon">+</span>
+              </summary>
+              <div class="wgl-faq-body">
+                We are based in Aulander, NC and Ahoskie, NC, and proudly serve homeowners across Hertford, Bertie, and
+                neighboring counties throughout northeastern North Carolina.
+              </div>
+            </details>
+
+            <!-- FAQ 5 (Warranty) -->
+            <details class="wgl-faq-item">
+              <summary class="wgl-faq-summary">
+                <span>Do you offer a warranty on your construction work?</span>
+                <span class="wgl-faq-icon">+</span>
+              </summary>
+              <div class="wgl-faq-body">
+                Yes, absolutely. We provide a 1-Year Workmanship Warranty on all completed residential remodeling and
+                construction work. If any issue related to our labor arises within the first year, we return promptly to
+                inspect and make it right.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FINAL CTA / CRM FORM SECTION ==================== -->
+      <section class="wgl-cta" id="quote">
+        <div class="wgl-container wgl-cta__grid">
+          <div class="wgl-cta__copy">
+            <div class="wgl-eyebrow">Get Started Today</div>
+            <h2>Ready to Remodel Your Home? Request Your Free Consultation.</h2>
+            <p style="color: var(--wgl-ink-secondary); font-size: 1.05rem;">
+              Tell us about your remodeling, deck, concrete, or roofing project. Owner Fidencio Reyes Mejía will review
+              your details and contact you promptly to schedule an on-site evaluation.
+            </p>
+
+            <div style="display: grid; gap: 0.8rem; margin: 1.4rem 0;">
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>Free, no-obligation on-site estimate</span>
+              </div>
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>Honest advice on budget, materials, and scope</span>
+              </div>
+              <div class="wgl-point" style="color: var(--wgl-ink);">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>Protected by our 1-Year Workmanship Warranty</span>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 0.5rem;">
+              <a href="tel:+12525292862" class="wgl-btn wgl-btn--primary">
+                <svg style="width: 17px; height: 17px; fill: currentColor;" viewBox="0 0 24 24">
+                  <path
+                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                </svg>
+                Call (252) 529-2862
+              </a>
+              <a href="mailto:Wheatgranite2023@gmail.com" class="wgl-btn wgl-btn--outline">
+                <svg style="width: 17px; height: 17px; fill: currentColor;" viewBox="0 0 24 24">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+                Email Directly
+              </a>
+            </div>
+          </div>
+
+          <!-- CRM FORM EMBED CARD -->
+          <div class="wgl-form-card">
+            <div class="wgl-form-header">
+              <h3>Request a Call &amp; Estimate</h3>
+              <p>Leave your details below or call directly at <a href="tel:+12525292862">(252) 529-2862</a>.</p>
+            </div>
+
+            <div class="wgl-crm-slot" id="crm-form-container">
+              <!-- ==============================================================
+                 PEGAR AQUÍ EL FORMULARIO DEL CRM DEL NUEVO CLIENTE (GoHighLevel/Embed)
+                 ============================================================== -->
+              <div class="wgl-form-fallback">
+                <p>
+                  <strong>Loading contact form&hellip;</strong><br>
+                  If the form does not appear, please contact us directly:
+                </p>
+                <a href="tel:+12525292862" class="wgl-btn wgl-btn--primary wgl-btn--sm">
+                  Call (252) 529-2862
+                </a>
+                <a href="mailto:Wheatgranite2023@gmail.com" class="wgl-btn wgl-btn--outline wgl-btn--sm">
+                  Wheatgranite2023@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="wgl-footer">
+      <div class="wgl-container">
+        <div class="wgl-footer__grid">
+          <div>
+            <a href="#top" class="wgl-brand">
+              <div class="wgl-brand__mark">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3L2 12h3v8h14v-8h3L12 3zm0 3.5L17 11v7h-3v-4h-4v4H7v-7l5-4.5z" />
+                </svg>
+              </div>
+              <div class="wgl-brand__text">
+                <span class="wgl-brand__name">Wheat Granite</span>
+                <span class="wgl-brand__sub" style="color: #dfb268;">Construction LLC</span>
+              </div>
+            </a>
+            <p style="margin-top: 1rem;">
+              Dependable residential construction and home remodeling across Aulander, Ahoskie, and surrounding North
+              Carolina communities. 7 years of proven field experience backed by a 1-Year Workmanship Warranty.
+            </p>
+          </div>
+
+          <div class="wgl-footer__col">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="#services">Interior &amp; Exterior Remodeling</a></li>
+              <li><a href="#services">Custom Decks &amp; Porches</a></li>
+              <li><a href="#services">Concrete Slabs &amp; Patios</a></li>
+              <li><a href="#services">Landscaping &amp; Grounds</a></li>
+              <li><a href="#services">Residential Roofing</a></li>
+              <li><a href="#services">Tile Installation</a></li>
+            </ul>
+          </div>
+
+          <div class="wgl-footer__col">
+            <h4>Contact &amp; Coverage</h4>
+            <div class="wgl-footer__contact">
+              <a href="tel:+12525292862">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                </svg>
+                (252) 529-2862
+              </a>
+              <a href="mailto:Wheatgranite2023@gmail.com">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+                Wheatgranite2023@gmail.com
+              </a>
+              <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 4px;">
+                <svg style="margin-top: 3px;" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+                <span>Aulander, NC &amp; Ahoskie, NC (and surrounding communities)</span>
+              </div>
+              <div style="color: #dfb268; font-weight: 600; margin-top: 4px;">
+                Owner: Fidencio Reyes Mejía
+              </div>
+            </div>
+          </div>
+        </div>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="wgl-footer">
+    <div class="wgl-container">
+      <div class="wgl-footer__grid">
+        <div>
+          <a href="#top" class="wgl-brand">
+            <div class="wgl-brand__mark">
+              <img data-src="logo-wheat-granite.jpg" alt="Wheat Granite Construction LLC Logo">
+            </div>
+            <div class="wgl-brand__text">
+              <span class="wgl-brand__name">Wheat Granite</span>
+              <span class="wgl-brand__sub" style="color: #dfb268;">Construction LLC</span>
+            </div>
+          </a>
+          <p style="margin-top: 1rem;">
+            Dependable residential construction and home remodeling across Aulander, Ahoskie, and surrounding North Carolina communities. 7 years of proven field experience backed by a 1-Year Workmanship Warranty.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== FLOATING MOBILE CALL BAR (<640px) ==================== -->
+    <div class="wgl-mobile-bar" aria-label="Mobile Quick Action Bar">
+      <div class="wgl-mobile-bar__inner">
+        <a href="tel:+12525292862" class="wgl-btn wgl-btn--primary wgl-btn--sm">
+          <svg style="width: 16px; height: 16px; fill: currentColor;" viewBox="0 0 24 24">
+            <path
+              d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+          </svg>
+          Call (252) 529-2862
+        </a>
+        <a href="#quote" class="wgl-btn wgl-btn--outline wgl-btn--sm">
+          Request Call
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    (function () {
+      // Configurable Image Base Folder.
+      // Loads from './assets/img/' for both local preview and GitHub Pages (/WheathGranite/).
+      var IMG_BASE = "./assets/img/";
+
+      // Load background images
+      document.querySelectorAll("[data-bg]").forEach(function (el) {
+        var file = el.getAttribute("data-bg") + ".webp";
+        el.style.backgroundImage = 'url("' + IMG_BASE + file + '")';
+      });
+
+      // Load <img> tags with data-src
+      document.querySelectorAll("img[data-src]").forEach(function (img) {
+        var raw = img.getAttribute("data-src");
+        var file = /\.[a-z0-9]+$/i.test(raw) ? raw : raw + ".webp";
+        img.src = IMG_BASE + file;
+      });
+
+      // Clean up stray non-standard elements appended after footer by external scripts
+      var hideStrayBlocks = function () {
+        var footer = document.querySelector(".wgl-footer");
+        if (!footer) return;
+        var ignoredTags = new Set(["SCRIPT", "STYLE", "LINK", "NOSCRIPT", "TEMPLATE"]);
+        for (var el = footer.nextElementSibling; el; el = el.nextElementSibling) {
+          if (ignoredTags.has(el.tagName)) continue;
+          var pos = getComputedStyle(el).position;
+          if (pos === "static" || pos === "relative") {
+            el.style.setProperty("display", "none", "important");
+          }
+        }
+      };
+      hideStrayBlocks();
+      if (window.MutationObserver) {
+        new MutationObserver(hideStrayBlocks).observe(document.body, { childList: true });
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
