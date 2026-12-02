@@ -10,7 +10,7 @@ URL base de GitHub Pages: `https://amendoza73-dotcom.github.io/WheathGranite`
 
 | # | Archivo | URL Pública en GitHub Pages |
 | :---: | :--- | :--- |
-| 1 | `logo-wheat-granite.jpg` | `https://amendoza73-dotcom.github.io/WheathGranite/assets/img/logo-wheat-granite.jpg` |
+| 1 | `logo-wheat-granite.png` | `https://amendoza73-dotcom.github.io/WheathGranite/assets/img/logo-wheat-granite.png` |
 | 2 | `wheathgranite2.webp` | `https://amendoza73-dotcom.github.io/WheathGranite/assets/img/wheathgranite2.webp` |
 | 3 | `wheathgranite7.webp` | `https://amendoza73-dotcom.github.io/WheathGranite/assets/img/wheathgranite7.webp` |
 | 4 | `wheathgranite9.webp` | `https://amendoza73-dotcom.github.io/WheathGranite/assets/img/wheathgranite9.webp` |
