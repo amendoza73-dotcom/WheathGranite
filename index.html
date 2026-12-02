@@ -296,17 +296,40 @@
     }
 
 .wgl-brand__mark {
-  width: 48px;
-  height: 48px;
+  width: 54px;
+  height: 54px;
   background: #ffffff;
   border: 1px solid rgba(22, 25, 29, 0.12);
-  border-radius: 8px;
+  border-radius: 10px;
   display: grid;
   place-items: center;
-  padding: 3px;
+  padding: 2px;
   overflow: hidden;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   flex-shrink: 0;
+}
+
+.wgl-header .wgl-brand {
+  position: relative;
+  width: 78px;
+  height: var(--wgl-header-h);
+}
+
+.wgl-header .wgl-brand__mark {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 76px;
+  height: 76px;
+  z-index: 105;
+  border: 1.5px solid var(--wgl-wheat-border);
+  border-radius: 12px;
+  padding: 3px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.wgl-header .wgl-brand__text {
+  display: none;
 }
 
 .wgl-brand__mark img {
@@ -1199,6 +1222,16 @@
 
       .wgl-header__phone {
         display: flex;
+      }
+
+      .wgl-header .wgl-brand {
+        width: 118px;
+      }
+
+      .wgl-header .wgl-brand__mark {
+        top: 6px;
+        width: 112px;
+        height: 112px;
       }
 
       .wgl-nav a {
